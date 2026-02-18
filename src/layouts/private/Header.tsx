@@ -448,10 +448,10 @@ const Header: React.FC = () => {
         <div className="flex items-center gap-2">
           <div
             onClick={() => navigate("/")}
-            className="h-10 w-20 cursor-pointer"
+            className="h-16 w-40 cursor-pointer"
           >
             <img
-              src="https://sitethemedata.com/sitethemes/allpanelexch.com/front/logo.png"
+              src="/cric.png"
               className="h-full w-full object-contain"
               alt=""
               loading="lazy"

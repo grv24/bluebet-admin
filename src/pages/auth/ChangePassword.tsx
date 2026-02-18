@@ -104,7 +104,7 @@ const ChangePassword = () => {
         {/* logo */}
         <div className="">
           <img
-            src="https://allpanealexch.com/assets/hosts/allpanealexch.com/logo.png?v=1.4"
+            src="/cric.png"
             className="h-20 w-full"
             alt=""
             loading="lazy"

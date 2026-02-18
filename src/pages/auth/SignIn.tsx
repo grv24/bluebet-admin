@@ -304,7 +304,7 @@ const SignIn = () => {
         {/* logo */}
         <div className="">
           <img
-            src="	https://sitethemedata.com/sitethemes/allpanelexch.com/front/logo.png"
+            src="/cric.png"
             className="h-20 w-full"
             alt=""
             loading="lazy"
